@@ -1,0 +1,126 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    background:
+    radial-gradient(circle at 20% 30%, rgba(0,247,255,0.25), transparent 40%),
+    radial-gradient(circle at 80% 20%, rgba(127,90,255,0.25), transparent 45%),
+    radial-gradient(circle at 50% 80%, rgba(255,0,200,0.10), transparent 50%),
+    #050816;
+    color:white;
+    overflow:hidden;
+}
+
+body::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+    linear-gradient(120deg, rgba(0,247,255,0.05) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(127,90,255,0.04) 1px, transparent 1px);
+    background-size:80px 80px;
+    pointer-events:none;
+}
+
+.main{
+    width:90%;
+    margin:auto;
+    min-height:100vh;
+    position:relative;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 0;
+}
+
+.logo{
+    font-size:30px;
+    color:#00f7ff;
+    letter-spacing:2px;
+    text-shadow:0 0 10px rgba(0,247,255,0.6);
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#cbd5e1;
+    font-size:17px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00f7ff;
+}
+
+.content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:80vh;
+}
+
+.left{
+    width:45%;
+}
+
+.left h1{
+    font-size:60px;
+    line-height:75px;
+    margin-bottom:20px;
+}
+
+.left p{
+    font-size:20px;
+    color:#94a3b8;
+    line-height:32px;
+    margin-bottom:35px;
+}
+
+.buttons a{
+    text-decoration:none;
+    padding:14px 32px;
+    background:linear-gradient(90deg,#00f7ff,#7f5cff);
+    color:black;
+    margin-right:15px;
+    border-radius:8px;
+    font-weight:bold;
+    transition:0.3s;
+    box-shadow:0 0 15px rgba(0,247,255,0.3);
+}
+
+.buttons a:hover{
+    box-shadow:0 0 25px rgba(127,90,255,0.5);
+}
+
+.buttons .btn2{
+    background:transparent;
+    color:#00f7ff;
+    border:1px solid #00f7ff;
+}
+
+.right{
+    width:40%;
+    height:500px;
+}
+
+.right iframe{
+    width:100%;
+    height:100%;
+    border:none;
+}
